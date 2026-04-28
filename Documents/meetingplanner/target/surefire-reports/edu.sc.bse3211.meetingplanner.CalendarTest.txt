@@ -1,0 +1,70 @@
+-------------------------------------------------------------------------------
+Test set: edu.sc.bse3211.meetingplanner.CalendarTest
+-------------------------------------------------------------------------------
+Tests run: 59, Failures: 13, Errors: 5, Skipped: 0, Time elapsed: 0.161 s <<< FAILURE! - in edu.sc.bse3211.meetingplanner.CalendarTest
+testAddMeeting_november31(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.015 s  <<< FAILURE!
+java.lang.AssertionError: Expected exception: edu.sc.bse3211.meetingplanner.TimeConflictException
+
+testClearSchedule_removesAllMeetings(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: Unexpected exception: Month does not exist.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testClearSchedule_removesAllMeetings(CalendarTest.java:561)
+
+testIsBusy_notBusyBeforeMeeting(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.AssertionError: Should not be busy before meeting
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testIsBusy_notBusyBeforeMeeting(CalendarTest.java:403)
+
+testAddMeeting_partialOverlapStart(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.Exception: Unexpected exception, expected<edu.sc.bse3211.meetingplanner.TimeConflictException> but was<java.lang.NullPointerException>
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testAddMeeting_partialOverlapStart(CalendarTest.java:321)
+
+testAddMeeting_february30(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.AssertionError: Expected exception: edu.sc.bse3211.meetingplanner.TimeConflictException
+
+testAddMeeting_february31(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: Expected exception: edu.sc.bse3211.meetingplanner.TimeConflictException
+
+testIsBusy_notBusyAfterMeeting(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.AssertionError: Should not be busy after meeting
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testIsBusy_notBusyAfterMeeting(CalendarTest.java:390)
+
+testAddMeeting_june31(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.AssertionError: Expected exception: edu.sc.bse3211.meetingplanner.TimeConflictException
+
+testAddMeeting_partialOverlapMiddle(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.Exception: Unexpected exception, expected<edu.sc.bse3211.meetingplanner.TimeConflictException> but was<java.lang.NullPointerException>
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testAddMeeting_partialOverlapMiddle(CalendarTest.java:329)
+
+testAddMeeting_december(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: December (month 12) should be valid: Month does not exist.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testAddMeeting_december(CalendarTest.java:55)
+
+testAddMeeting_backToBackAllowed(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.AssertionError: Back-to-back meetings should be allowed: Overlap with another item - First - scheduled from 9 and 10
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testAddMeeting_backToBackAllowed(CalendarTest.java:308)
+
+testAddMeeting_lastDayLastMonth(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.002 s  <<< FAILURE!
+java.lang.AssertionError: Should allow meeting on Dec 31: Month does not exist.
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testAddMeeting_lastDayLastMonth(CalendarTest.java:130)
+
+testAddMeeting_multipleNonOverlapping(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.003 s  <<< FAILURE!
+java.lang.AssertionError: Multiple non-overlapping meetings should work: Overlap with another item - Meeting 1 - scheduled from 9 and 10
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testAddMeeting_multipleNonOverlapping(CalendarTest.java:104)
+
+testAddMeeting_completeContainment(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.Exception: Unexpected exception, expected<edu.sc.bse3211.meetingplanner.TimeConflictException> but was<java.lang.NullPointerException>
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testAddMeeting_completeContainment(CalendarTest.java:337)
+
+testAddMeeting_september31(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: Expected exception: edu.sc.bse3211.meetingplanner.TimeConflictException
+
+testPrintAgenda_entireMonth(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.002 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "edu.sc.bse3211.meetingplanner.Room.getID()" because "this.room" is null
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testPrintAgenda_entireMonth(CalendarTest.java:616)
+
+testPrintAgenda_withMeetings(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "edu.sc.bse3211.meetingplanner.Room.getID()" because "this.room" is null
+	at edu.sc.bse3211.meetingplanner.CalendarTest.testPrintAgenda_withMeetings(CalendarTest.java:600)
+
+testAddMeeting_april31(edu.sc.bse3211.meetingplanner.CalendarTest)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.AssertionError: Expected exception: edu.sc.bse3211.meetingplanner.TimeConflictException
+
